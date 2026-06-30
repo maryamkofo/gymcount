@@ -16,11 +16,12 @@ st.markdown("""
 
 .hero-title {
     font-family: 'Archivo Black', sans-serif;
-    font-size: 56px;
+    font-size: clamp(32px, 9vw, 56px);
     color: #FF8200;
     line-height: 1;
     margin-bottom: 0;
     letter-spacing: -1px;
+    white-space: nowrap;
 }
 
 .hero-sub {
